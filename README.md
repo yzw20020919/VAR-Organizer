@@ -38,6 +38,12 @@ VAR Organizer 的两个功能来自对 **VamToolsV1.8.8.exe（Vam工具箱）** 
 
 已在一台 Windows 11 x64 电脑上，以 32 位和 64 位进程分别测试同一发布程序集的分类、改名、语言切换和 CSV 导出。Windows 10 和独立的 32 位 Windows 安装尚未实机验证。本发布包仅提供 Windows 桌面程序。[微软系统要求](https://learn.microsoft.com/zh-cn/dotnet/framework/get-started/system-requirements)
 
+### 开源协议
+
+VAR Organizer 的原创源码、构建脚本、文档和本项目编译的 `dist/VAR-Organizer.exe` 采用 [MIT 许可证](LICENSE)。复制或分发全部或实质性部分时，请保留版权声明和许可声明。
+
+根目录的 `VamToolsV1.8.8.exe` 是第三方程序，排除在本项目的 MIT 授权范围之外。其使用及再分发须遵循原权利人的授权。
+
 ## English
 
 ### Origin and status of the original toolbox
@@ -72,3 +78,9 @@ CSV files use UTF-8 with a BOM for Excel. A new scan replaces the previous batch
 Intended for Windows 10/11 desktops with **.NET Framework 4.8 or 4.8.1**. Copy the **AnyCPU** executable to another compatible PC to use it. Processing runs locally and requires no Python installation, VamTools installation or network service. Source files are under `src/`. Run `build.cmd` from the repository on Windows to compile `dist/VAR-Organizer.exe` with the .NET Framework C# compiler.
 
 The same release assembly was tested in 32-bit and 64-bit processes on one Windows 11 x64 PC, covering classification, renaming, language switching and CSV export. Windows 10 and a separate 32-bit Windows installation have not been independently tested. This package ships a Windows desktop executable. [Microsoft system requirements](https://learn.microsoft.com/en-us/dotnet/framework/get-started/system-requirements)
+
+### License
+
+The [MIT License](LICENSE) covers VAR Organizer's original source code, build script, documentation, and compiled `dist/VAR-Organizer.exe`. Include the copyright and permission notices when copying or distributing all or substantial portions of the software.
+
+The third-party `VamToolsV1.8.8.exe` in the repository root is excluded from this MIT grant. Its use and redistribution are subject to the original rights holder's terms.
